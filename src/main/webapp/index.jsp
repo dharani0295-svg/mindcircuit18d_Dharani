@@ -19,9 +19,8 @@
 </head>
 <body>
 
-   <h1>Welcome to Dharani's Page</h1>
-    <h2>My DevOps Learning Journey</h2>
-    <p>Learning, Practicing, and Building My Future in DevOps.</p>
+   <h1>Welcome to Devops</h1>
+   
 </body>
 </html>
 
