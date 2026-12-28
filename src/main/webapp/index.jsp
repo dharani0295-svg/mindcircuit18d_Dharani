@@ -5,7 +5,7 @@
     <title>Dharani Page</title>
     <style>
         body {
-            background: linear-gradient(to right,red);
+            background: linear-gradient(to right,red,green);
             color: white;
             text-align: center;
             font-family: Arial, sans-serif;
